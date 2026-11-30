@@ -52,3 +52,9 @@ The existing top hero card now explicitly says “Three concrete business cases�
 ## Developer-focused positioning
 
 Updated the headline to “Run microservices reliably. Investigate production issues faster.” Supporting copy explains application logs, AI-agent investigation, and source-backed RAG guidance. The hero explicitly states that investigation time savings are not measured and integration is proposed. Existing scheduling-only scope, ongoing status, and 17-pass live-test evidence are retained.
+
+## Kube-Holmes architecture correction
+
+Re-read graph.py and tools.py. Corrected the diagram from a misleading data pipeline to actual control flow: messages → model → conditional ToolNode/END; tools read a Pod and extract evidence internally; tool results return to the model. Shows the no-tool exit and identifies LangGraph as loop owner. Updated accessible diagram description and explanatory note. The live read remains read-only; API errors are distinct from no finding.
+
+Validation: compiled graph edges exactly match START→model, model→tools, model→END, tools→model. Re-ran graph and live-tool unit tests: 7 passed, zero skipped in 0.40s. This targeted rerun is separate from the recorded 17-case full live-suite result.
