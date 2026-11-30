@@ -1,0 +1,28 @@
+# Verification record
+
+Date: 2026-11-29, America/New_York.
+
+## Completed
+
+- Read the local implementation, README, fixtures, scenario manifests, live-test script, and all tests. Initial tracked working tree was clean; final `git diff` confirms no tracked application changes.
+- Kube-Holmes regular tests: **13 passed, 4 skipped in 0.58s**, using `.venv/bin/python -m pytest -v -p no:cacheprovider`. No live Kubernetes/Ollama execution or cluster mutation.
+- Retrieved both public showcases, the detailed recovery report, its downloadable text evidence, and KubeCompass's demo script. Opened the three linked Kubernetes documentation pages. Authenticated GitHub metadata confirmed repository access/privacy boundaries.
+- Parsed both generated HTML pages. Checked all **30 internal references**, including assets and fragments; all resolve. No duplicate IDs and no root-relative asset/navigation URLs.
+- Served the artifact at `/dist/`, exercising a non-root URL prefix. Both pages, CSS, JavaScript, and SVG returned HTTP **200**.
+- Source review confirmed semantic headings and landmarks, skip navigation, native keyboard-operable anchors/disclosures, visible focus styling, focusable horizontally scrollable tables, mobile layout rules, and reduced-motion support. These are implementation checks, not a browser accessibility certification.
+- Site needs no external asset requests or dependencies. ZIP contains only the standalone portfolio source, deployment workflow, and documentation. Archive integrity checked with Python ZipFile.
+
+## Verification limits
+
+- Browser inventory reported “browser access host is unavailable.” Attempts to obtain native Firefox and Chrome app access both timed out. Desktop/mobile screenshot inspection, actual keyboard interaction, rendered overflow, and browser console checks could not be completed. No visual QA pass is claimed.
+- Node was not installed at the checked command locations, so `node --check` was unavailable. The optional JavaScript enhancement was source-reviewed only. Navigation and native disclosures do not depend on it.
+- JFrog article retrieval returned HTTP 403; its original source-linked destination is preserved. LinkedIn profile contents were not reviewed.
+- No private o11ycare source audit, KubeCompass application run, recovery replay, integration test was performed.
+
+## Recommended final browser acceptance before publication
+
+Preview with the README command. At desktop and 390px mobile widths: inspect the hero, all three projects, diagram, walkthrough, evidence table, roadmap, and contact section; scroll tables horizontally; navigate by keyboard; expand each disclosure; follow the evidence register and return links. Check both normal and reduced-motion preferences. Run the same checks at the eventual GitHub Pages repository URL after an explicitly authorized deployment.
+
+## Brown and mustard presentation update
+
+The user requested a softer brown/mustard palette and explicitly authorized a separate GitHub Pages repository. Primary contrast checks: body 10.80:1; muted text on pale background 5.22:1; button 6.70:1; accent text 5.46:1. All pass WCAG AA for normal text. This is a computed color check, not a full accessibility audit. The new split hero follows the o11ycare showcase composition, with an evidence summary instead of decorative orbit art.
