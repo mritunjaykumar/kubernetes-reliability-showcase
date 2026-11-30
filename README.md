@@ -20,7 +20,7 @@ To check repository-subpath hosting, run `python3 -m http.server 8000` from this
 
 ## Structure
 
-- `dist/index.html`: portfolio, project deep dives, architecture, illustrative incident, validation, status, roadmap, contact.
+- `dist/index.html`: three leading business cases, portfolio, project deep dives, architecture, illustrative incident, validation, status, roadmap, contact.
 - `dist/evidence.html`: visitor-facing evidence register.
 - `dist/assets/`: CSS, optional enhancement JavaScript, SVG favicon.
 - `dist/.nojekyll`: static-host marker.

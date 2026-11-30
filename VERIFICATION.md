@@ -26,3 +26,7 @@ Preview with the README command. At desktop and 390px mobile widths: inspect the
 ## Brown and mustard presentation update
 
 The user requested a softer brown/mustard palette and explicitly authorized a separate GitHub Pages repository. Primary contrast checks: body 10.80:1; muted text on pale background 5.22:1; button 6.70:1; accent text 5.46:1. All pass WCAG AA for normal text. This is a computed color check, not a full accessibility audit. The new split hero follows the o11ycare showcase composition, with an evidence summary instead of decorative orbit art.
+
+## Business-case introduction
+
+Added three business cases as the first content section, before the engineering narrative. Kube-Holmes uses the broader workload-failure framing with scheduling identified as the only implemented diagnostic area. Other investigation areas are explicitly proposed. Business benefits are intended value, not measured time savings. Native anchors link each case to its project detail. Checked one H1, all internal links and asset paths, and mobile CSS stacking. Browser visual verification remains unavailable.
