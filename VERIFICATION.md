@@ -5,7 +5,7 @@ Date: 2026-11-29, America/New_York.
 ## Completed
 
 - Read the local implementation, README, fixtures, scenario manifests, live-test script, and all tests. Initial tracked working tree was clean; final `git diff` confirms no tracked application changes.
-- Kube-Holmes regular tests: **13 passed, 4 skipped in 0.58s**, using `.venv/bin/python -m pytest -v -p no:cacheprovider`. No live Kubernetes/Ollama execution or cluster mutation.
+- Kube-Holmes full suite: **17 passed, zero skipped in 7.69s**, using `./scripts/test-live-kubernetes.sh -p no:cacheprovider --junitxml=<local-report-path>`. All 4 live cases passed; both scenario Pods were cleaned up. Application code/tests unchanged. Sanitized per-case results are published at `dist/kube-holmes-test-results.json`.
 - Retrieved both public showcases, the detailed recovery report, its downloadable text evidence, and KubeCompass's demo script. Opened the three linked Kubernetes documentation pages. Authenticated GitHub metadata confirmed repository access/privacy boundaries.
 - Parsed both generated HTML pages. Checked all **30 internal references**, including assets and fragments; all resolve. No duplicate IDs and no root-relative asset/navigation URLs.
 - Served the artifact at `/dist/`, exercising a non-root URL prefix. Both pages, CSS, JavaScript, and SVG returned HTTP **200**.
@@ -17,7 +17,7 @@ Date: 2026-11-29, America/New_York.
 - Browser inventory reported “browser access host is unavailable.” Attempts to obtain native Firefox and Chrome app access both timed out. Desktop/mobile screenshot inspection, actual keyboard interaction, rendered overflow, and browser console checks could not be completed. No visual QA pass is claimed.
 - Node was not installed at the checked command locations, so `node --check` was unavailable. The optional JavaScript enhancement was source-reviewed only. Navigation and native disclosures do not depend on it.
 - JFrog article retrieval returned HTTP 403; its original source-linked destination is preserved. LinkedIn profile contents were not reviewed.
-- No private o11ycare source audit, KubeCompass application run, recovery replay, integration test was performed.
+- No private o11ycare source audit, KubeCompass application run, recovery replay, or cross-project integration test was performed.
 
 ## Recommended final browser acceptance before publication
 

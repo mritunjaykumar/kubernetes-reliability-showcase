@@ -1,0 +1,125 @@
+{
+  "project": "Kube-Holmes",
+  "source_commit": "203ce9257cbed50b08fc1f802aecbe5d62840d2b",
+  "started_at": "2026-11-29T22:46:18.968090-05:00",
+  "duration_seconds": 7.685,
+  "tests": 17,
+  "passed": 17,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "environment": {
+    "kubernetes": "Docker Desktop",
+    "node_allocatable_cpu": 14,
+    "model": "llama3.2:latest",
+    "python": "3.12.12",
+    "pytest": "9.2.0"
+  },
+  "command": "./scripts/test-live-kubernetes.sh -p no:cacheprovider --junitxml=<local-report-path>",
+  "cleanup": "Both scenario Pods deleted; wrapper exited 0.",
+  "scope": "13 regular tests, 2 live Ollama fixture cases, 2 live Kubernetes + Ollama cases. Scheduling evidence only; not a cross-project integration or general AI accuracy benchmark.",
+  "cases": [
+    {
+      "module": "tests.test_diagnostics",
+      "name": "test_scheduled_pod_has_no_scheduling_failure",
+      "seconds": 0.0,
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_diagnostics",
+      "name": "test_unschedulable_pod_returns_failure_message",
+      "seconds": 0.0,
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_diagnostics",
+      "name": "test_scheduling_failure_after_unrelated_condition",
+      "seconds": 0.0,
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_graph",
+      "name": "test_graph_executes_tool_and_returns_evidence_to_model[unschedulable]",
+      "seconds": 0.008,
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_graph",
+      "name": "test_graph_executes_tool_and_returns_evidence_to_model[scheduled]",
+      "seconds": 0.004,
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_graph",
+      "name": "test_graph_ends_when_model_requests_no_tools",
+      "seconds": 0.001,
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_graph",
+      "name": "test_graph_limits_repeated_tool_requests",
+      "seconds": 0.004,
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_graph_kubernetes",
+      "name": "test_agent_inspects_live_scheduling_scenario[insufficient-cpu-True]",
+      "seconds": 3.714,
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_graph_kubernetes",
+      "name": "test_agent_inspects_live_scheduling_scenario[scheduled-pod-False]",
+      "seconds": 0.976,
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_graph_ollama",
+      "name": "test_live_agent_inspects_fixture[unschedulable]",
+      "seconds": 1.503,
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_graph_ollama",
+      "name": "test_live_agent_inspects_fixture[scheduled]",
+      "seconds": 1.076,
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_kubernetes_api",
+      "name": "test_fetch_pod_uses_explicit_target_and_serializes_response",
+      "seconds": 0.001,
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_kubernetes_api",
+      "name": "test_fetch_pod_propagates_api_errors_and_closes_client[403]",
+      "seconds": 0.001,
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_kubernetes_api",
+      "name": "test_fetch_pod_propagates_api_errors_and_closes_client[404]",
+      "seconds": 0.0,
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_live_pod_tool",
+      "name": "test_live_tool_fetches_requested_pod_and_returns_evidence[unschedulable]",
+      "seconds": 0.001,
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_live_pod_tool",
+      "name": "test_live_tool_fetches_requested_pod_and_returns_evidence[scheduled]",
+      "seconds": 0.001,
+      "result": "passed"
+    },
+    {
+      "module": "tests.test_live_pod_tool",
+      "name": "test_live_tool_does_not_report_api_failure_as_no_finding",
+      "seconds": 0.0,
+      "result": "passed"
+    }
+  ]
+}

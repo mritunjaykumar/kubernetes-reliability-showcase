@@ -22,6 +22,7 @@ To check repository-subpath hosting, run `python3 -m http.server 8000` from this
 
 - `dist/index.html`: three leading business cases, portfolio, project deep dives, architecture, illustrative incident, validation, status, roadmap, contact.
 - `dist/evidence.html`: visitor-facing evidence register.
+- `dist/kube-holmes-test-results.json`: sanitized full-suite results (17 passed, zero skipped), including live Ollama/Kubernetes cases.
 - `dist/assets/`: CSS, optional enhancement JavaScript, SVG favicon.
 - `dist/.nojekyll`: static-host marker.
 - `.github/workflows/pages.yml`: GitHub Pages artifact deployment.

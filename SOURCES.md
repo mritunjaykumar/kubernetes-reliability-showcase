@@ -14,14 +14,14 @@ No applicable AGENTS.md was found in the checkout or its ancestor paths. Initial
 | `src/kube_holmes/graph.py` | LangGraph model/tool loop, `llama3.2:latest`, temperature 0, both tools bound, no enforced tool call before an answer. |
 | `src/kube_holmes/tools.py`, `diagnostics.py`, `models.py` | Fixture/live inspection; first `PodScheduled=False`; reason/message structure; null when no condition found. |
 | `src/kube_holmes/kubernetes_api.py`, `loader.py` | Explicit context/namespace/name; managed API client; Pod serialization; JSON object validation. |
-| All six test modules and `tests/conftest.py` | Regular vs opt-in test separation; deterministic evidence tests; graph tool routing and recursion; 403/404 behavior; actual service tests exist but were skipped. |
+| All six test modules and `tests/conftest.py` | Regular vs opt-in test separation; deterministic evidence tests; graph tool routing and recursion; 403/404 behavior; all four opt-in service cases passed in the subsequent full-suite run. |
 | `fixtures/pod_pending.json` | Authored unschedulable Pod fixture with insufficient CPU message; not an incident log. |
 | `scenarios/insufficient-cpu.yaml`, `scenarios/scheduled-pod.yaml` | 15-CPU and small scheduling scenarios. |
-| `scripts/test-live-kubernetes.sh` | Docker Desktop scenario setup, waits, live test invocation, and cleanup; script mutates scenario Pods and was not executed. |
+| `scripts/test-live-kubernetes.sh` | Docker Desktop scenario setup, waits, live test invocation, and cleanup; script was executed; both scenario Pods were created and cleaned up successfully. |
 
 No separate `docs/` or `examples/` directories or architecture documents were present. Architecture was derived from implementation and tests rather than invented documentation.
 
-Executed `.venv/bin/python -m pytest -v -p no:cacheprovider`: **13 passed, 4 skipped in 0.58s**. Four opt-in cases require Ollama and/or Kubernetes. These were not run; no cluster changes were made. Python 3.12.12, pytest 9.2.0. The model/API paths in regular tests are mocked where appropriate.
+Executed `./scripts/test-live-kubernetes.sh -p no:cacheprovider --junitxml=<local-report-path>` on November 29, 2026 at 22:46:18 America/New_York: **17 passed, zero skipped, zero failures/errors in 7.69s**. Includes 13 regular cases, 2 live Ollama fixture cases, and 2 live Kubernetes + Ollama cases. Python 3.12.12, pytest 9.2.0, llama3.2:latest; Docker Desktop node has 14 allocatable CPU cores. Both scenario Pods were deleted; wrapper exit status was 0. The earlier regular-only run is superseded. See `dist/kube-holmes-test-results.json` for the sanitized per-case record. Application code and tests were unchanged.
 
 Source links in the website pin the above commit at https://github.com/mritunjaykumar/kube-holmes. Authenticated GitHub metadata confirmed the repository is private. Anonymous visitors may see 404; that is an access limitation, not a functional result. No private source files are included in this artifact.
 
