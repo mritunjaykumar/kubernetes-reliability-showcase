@@ -48,3 +48,7 @@ Made the AI agent and RAG pipeline labels explicit in the existing top card. Add
 Replaced the brown/mustard colors with the original showcases’ navy `#122456`, electric blue `#364cff`, white, pale `#f4f6fc`, muted `#5c6880`, and border `#e0e5ef`. Preserved layout and AI/RAG technology labels. Updated both pages, favicon, buttons, diagrams, and source ZIP. Previous warm-palette contrast figures are historical.
 
 The existing top hero card now explicitly says “Three concrete business cases”; its RAG example names rollbacks, memory limits, and health probes. On mobile the card appears before the narrative. AI agent and RAG labels and technology lines remain visible.
+
+## Developer-focused positioning
+
+Updated the headline to “Run microservices reliably. Investigate production issues faster.” Supporting copy explains application logs, AI-agent investigation, and source-backed RAG guidance. The hero explicitly states that investigation time savings are not measured and integration is proposed. Existing scheduling-only scope, ongoing status, and 17-pass live-test evidence are retained.

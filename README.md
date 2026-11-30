@@ -1,6 +1,6 @@
-# Kubernetes Reliability portfolio
+# Reliable Microservices on Kubernetes portfolio
 
-Buildless portfolio for three independent projects, using the shared o11ycare / KubeCompass palette: navy, electric blue, white, and pale blue. Kube-Holmes remains ongoing; its application source is unchanged.
+Buildless portfolio focused on helping developers run microservices reliably on Kubernetes and investigate production issues. It presents three independent projects, using the shared o11ycare / KubeCompass palette: navy, electric blue, white, and pale blue. Kube-Holmes remains ongoing; its application source is unchanged.
 
 Repository: https://github.com/mritunjaykumar/kubernetes-reliability-showcase
 
