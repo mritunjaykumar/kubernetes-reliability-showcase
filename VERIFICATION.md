@@ -58,3 +58,5 @@ Updated the headline to “Run microservices reliably. Investigate production is
 Re-read graph.py and tools.py. Corrected the diagram from a misleading data pipeline to actual control flow: messages → model → conditional ToolNode/END; tools read a Pod and extract evidence internally; tool results return to the model. Shows the no-tool exit and identifies LangGraph as loop owner. Updated accessible diagram description and explanatory note. The live read remains read-only; API errors are distinct from no finding.
 
 Validation: compiled graph edges exactly match START→model, model→tools, model→END, tools→model. Re-ran graph and live-tool unit tests: 7 passed, zero skipped in 0.40s. This targeted rerun is separate from the recorded 17-case full live-suite result.
+
+Simplified the agent diagram to request → model → tool → evidence return, with a separate no-tool exit. Tool reading/extraction is a single caption; the verified flow is unchanged.
