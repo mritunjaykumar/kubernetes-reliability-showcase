@@ -1,6 +1,6 @@
 # Kubernetes Reliability portfolio
 
-Buildless portfolio for three independent projects, using warm cream, brown, and soft mustard. Kube-Holmes remains ongoing; its application source is unchanged.
+Buildless portfolio for three independent projects, using the shared o11ycare / KubeCompass palette: navy, electric blue, white, and pale blue. Kube-Holmes remains ongoing; its application source is unchanged.
 
 Repository: https://github.com/mritunjaykumar/kubernetes-reliability-showcase
 

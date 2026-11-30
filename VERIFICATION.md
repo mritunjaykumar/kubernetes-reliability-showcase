@@ -42,3 +42,7 @@ At the user’s request, removed the extra business-case introduction and placed
 ## AI and RAG technology visibility
 
 Made the AI agent and RAG pipeline labels explicit in the existing top card. Added compact stack lines for Python/LangChain/LangGraph/Ollama and Go/LangChainGo/Ollama/PostgreSQL/pgvector. Project details explain LangChain tools/model integration versus LangGraph orchestration. Existing implementation scope and limitations remain intact.
+
+## Shared showcase palette
+
+Replaced the brown/mustard colors with the original showcases’ navy `#122456`, electric blue `#364cff`, white, pale `#f4f6fc`, muted `#5c6880`, and border `#e0e5ef`. Preserved layout and AI/RAG technology labels. Updated both pages, favicon, buttons, diagrams, and source ZIP. Previous warm-palette contrast figures are historical.
