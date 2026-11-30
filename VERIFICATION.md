@@ -34,3 +34,7 @@ Added three business cases as the first content section, before the engineering 
 ## Compact business-case correction
 
 Restored the original hero and removed the large introductory headline and cards. The top introduction now consists of three 14px business-case lines, wrapping naturally on mobile. Kube-Holmes explicitly starts with Pod scheduling.
+
+## Reference-card correction
+
+At the user’s request, removed the extra business-case introduction and placed the three one-line cases directly into the existing hero summary card. Kept its original typography, colors, spacing, project labels, and evidence link.

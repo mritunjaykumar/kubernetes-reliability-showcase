@@ -13,6 +13,3 @@ header{background:var(--light);color:var(--ink);max-width:1240px;margin:auto;pad
 @media(max-width:1000px){header{padding-left:28px;padding-right:28px}.wrap{padding-left:28px;padding-right:28px}.hero{gap:30px;padding-top:40px;padding-bottom:45px}.hero-proof{padding:24px}.hero h1{font-size:46px}}
 @media(max-width:700px){header{padding:20px 22px}.wrap{padding-left:22px;padding-right:22px}.announcement{font-size:11px}.announcement span{margin:0 7px}.hero{grid-template-columns:1fr;padding-top:36px;padding-bottom:42px;gap:30px}.hero h1{font-size:clamp(40px,10vw,54px)}.hero-proof h2{font-size:29px}.hero-bottom p{font-size:17px}.hero-proof{padding:24px}.brand{font-size:22px}}
 
-/* Compact business context above the original hero. */
-.business-cases{padding-top:18px;padding-bottom:18px;border-bottom:1px solid var(--line)}.business-cases p{font-size:14px;line-height:1.6;color:var(--muted);margin:0}.business-cases p+p{margin-top:5px}.business-cases strong{color:var(--ink);font-weight:650;margin-right:8px}
-@media(max-width:700px){.business-cases{padding-top:15px;padding-bottom:15px}.business-cases p{font-size:14px}}
