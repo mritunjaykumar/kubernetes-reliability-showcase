@@ -30,3 +30,7 @@ The user requested a softer brown/mustard palette and explicitly authorized a se
 ## Business-case introduction
 
 Added three business cases as the first content section, before the engineering narrative. Kube-Holmes uses the broader workload-failure framing with scheduling identified as the only implemented diagnostic area. Other investigation areas are explicitly proposed. Business benefits are intended value, not measured time savings. Native anchors link each case to its project detail. Checked one H1, all internal links and asset paths, and mobile CSS stacking. Browser visual verification remains unavailable.
+
+## Compact business-case correction
+
+Restored the original hero and removed the large introductory headline and cards. The top introduction now consists of three 14px business-case lines, wrapping naturally on mobile. Kube-Holmes explicitly starts with Pod scheduling.
