@@ -38,3 +38,7 @@ Restored the original hero and removed the large introductory headline and cards
 ## Reference-card correction
 
 At the user’s request, removed the extra business-case introduction and placed the three one-line cases directly into the existing hero summary card. Kept its original typography, colors, spacing, project labels, and evidence link.
+
+## AI and RAG technology visibility
+
+Made the AI agent and RAG pipeline labels explicit in the existing top card. Added compact stack lines for Python/LangChain/LangGraph/Ollama and Go/LangChainGo/Ollama/PostgreSQL/pgvector. Project details explain LangChain tools/model integration versus LangGraph orchestration. Existing implementation scope and limitations remain intact.
