@@ -60,3 +60,5 @@ Re-read graph.py and tools.py. Corrected the diagram from a misleading data pipe
 Validation: compiled graph edges exactly match START→model, model→tools, model→END, tools→model. Re-ran graph and live-tool unit tests: 7 passed, zero skipped in 0.40s. This targeted rerun is separate from the recorded 17-case full live-suite result.
 
 Simplified the agent diagram to request → model → tool → evidence return, with a separate no-tool exit. Tool reading/extraction is a single caption; the verified flow is unchanged.
+
+Simplified the diagram to LangGraph ↔ Ollama and LangGraph ↔ inspection tools. Rechecked graph.py: the model emits tool calls; tools_condition routes them, and ToolNode executes them. The caption retains the repeated-loop/no-tool termination behavior.
