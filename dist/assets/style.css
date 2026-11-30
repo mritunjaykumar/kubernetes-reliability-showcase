@@ -16,3 +16,6 @@ header{background:var(--light);color:var(--ink);max-width:1240px;margin:auto;pad
 
 /* Compact, visible technology labels within the existing project layouts. */
 .proof-row .tech-line{display:block;font-size:12px;line-height:1.6;color:#364cff;margin-top:8px}.project-title .project-stack{font-size:14px;line-height:1.65;color:#364cff;margin:12px 0 18px}
+
+/* Keep the business-case card first when the hero stacks on mobile. */
+@media(max-width:700px){.hero-proof{order:-1}}

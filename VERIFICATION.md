@@ -46,3 +46,5 @@ Made the AI agent and RAG pipeline labels explicit in the existing top card. Add
 ## Shared showcase palette
 
 Replaced the brown/mustard colors with the original showcases’ navy `#122456`, electric blue `#364cff`, white, pale `#f4f6fc`, muted `#5c6880`, and border `#e0e5ef`. Preserved layout and AI/RAG technology labels. Updated both pages, favicon, buttons, diagrams, and source ZIP. Previous warm-palette contrast figures are historical.
+
+The existing top hero card now explicitly says “Three concrete business cases”; its RAG example names rollbacks, memory limits, and health probes. On mobile the card appears before the narrative. AI agent and RAG labels and technology lines remain visible.
